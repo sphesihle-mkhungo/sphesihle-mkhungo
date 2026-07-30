@@ -1,11 +1,13 @@
 # Hi there, I'm Sphesihle Mkhungo 
 
-## Biometrician | Data Analyst |
+## Biostatistician | Data Analyst |
 
 
-I am an Agricultural Biostatistician and Data Analyst with a passion for using data to solve real-world problems in agriculture, ecology, and environmental science. My work focuses on transforming complex research data into meaningful insights that support scientific discovery and evidence-based decision-making.
+I am an Agricultural Biostatistician and Data Analyst with a passion for using data to solve real-world problems in agriculture, ecology, and environmental science. 
+My work focuses on transforming complex research data into meaningful insights that support scientific discovery and evidence-based decision-making.
 
-I have several years of experience supporting agricultural and ecological research through data management, statistical modelling, visualization, and reporting. Although my academic background is in Biological and Ecological Sciences, I have developed strong analytical and programming skills through practical experience and continuous self-learning.
+I have several years of experience supporting agricultural and ecological research through data management, statistical modelling, visualization, and reporting.
+Although my academic background is in Biological and Ecological Sciences, I have developed strong analytical, statistical and programming skills, primarily using R, while expanding into Python and SQL.
 
 I am currently expanding my expertise in Data Science, Machine Learning, Database Systems, and Artificial Intelligence to build modern analytical solutions for agricultural research.
 
