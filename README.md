@@ -190,7 +190,7 @@ University of KwaZulu-Natal
 # Connect with Me
 
 GitHub:
-https://github.com/uSphe-MK
+https://github.com/sphesihle-mkhungo
 
 LinkedIn:
 https://www.linkedin.com/in/sphesihlemkhungo13
