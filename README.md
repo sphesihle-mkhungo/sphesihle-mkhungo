@@ -1,6 +1,6 @@
 # Hi there, I'm Sphesihle Mkhungo 
 
-## Biostatistician | Data Analyst |
+## Biostatistician | Data Analyst | Researcher
 
 
 I am an Agricultural Biostatistician and Data Analyst with a passion for using data to solve real-world problems in agriculture, ecology, and environmental science. 
