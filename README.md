@@ -167,17 +167,23 @@ University of KwaZulu-Natal
 # Publications
 
 1. **Long-term effect of nitrogen application and tillage on soil fertility parameters under dryland conditions** – *Scientific Reports* (2025)
-2. **Dryland Fodder Radish Genotypes: Planting Date Effects on Nutritive Value and In-Vitro Dry Matter Degradability in Midlands of KwaZulu-Natal, South Africar** – *Grasses* (2025)
-3. **Soil and Plant Nutrients Are Maintained—and Can Be Enhanced—by Long-Term Frequent Fire in an Afromontane Grassland** – *Journal of Vegetation Science* (2025)
-4. **Chemical composition and in-vitro dry matter degradability of Eragrostis curvula grass hay supplemented with Raphanus sativus** – *African Journal of Range & Forage Science* (2025)
+   https://www.nature.com/articles/s41598-025-16163-6
+   
+3. **Dryland Fodder Radish Genotypes: Planting Date Effects on Nutritive Value and In-Vitro Dry Matter Degradability in Midlands of KwaZulu-Natal, South Africar** – *Grasses* (2025)
+   https://www.mdpi.com/2813-3463/4/2/17
+   
+5. **Soil and Plant Nutrients Are Maintained—and Can Be Enhanced—by Long-Term Frequent Fire in an Afromontane Grassland** – *Journal of Vegetation Science* (2025)
+   https://onlinelibrary.wiley.com/doi/abs/10.1111/jvs.70102
+   
+7. **Chemical composition and in-vitro dry matter degradability of *Eragrostis curvula* grass hay supplemented with Raphanus sativus** – *African Journal of Range & Forage Science* (2025)
+    https://www.tandfonline.com/doi/abs/10.2989/10220119.2025.2517222
 
-https://www.nature.com/articles/s41598-025-16163-6
 
-https://www.mdpi.com/2813-3463/4/2/17
 
-https://onlinelibrary.wiley.com/doi/abs/10.1111/jvs.70102
 
-https://www.tandfonline.com/doi/abs/10.2989/10220119.2025.2517222
+
+
+
 
 ---
 
